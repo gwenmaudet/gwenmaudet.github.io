@@ -48,37 +48,31 @@ description: "Academic profile of Gwen Maudet, postdoctoral researcher in mathem
 
 
 <div class="news-panel">
-  <details>
-    <summary>
-      <span>Latest News</span>
-      <span class="news-hint">Updates on research, projects and activities</span>
-    </summary>
+    <h2>Experience &amp; Education</h2>
 
     <div class="news-scroll">
+<article class="news-item">
+      <div class="news-date">30 November 2026</div>
+      <div class="news-content">
+        <h4>LESMO project accepted for funding!</h4>
+        <p>
+          The binational Luxembourg–Ghent project
+          <strong>Learning-Enhanced Two-Stage Stochastic Mixed-Integer
+          Optimization for On-Site Energy Management</strong> has been
+          accepted for funding, with a total budget of
+          <strong>€1.2 million</strong>.
+        </p>
+        <p>
+          PhD and postdoctoral positions will be opening soon.
+          <a href="mailto:gwen.maudet@gmail.com">Get in touch</a>
+          for further information.
+        </p>
+      </div>
+    </article>
 
-      <article class="news-item">
-        <div class="news-date">30 November 2026</div>
-        <div class="news-content">
-          <h4>LESMO project accepted for funding!</h4>
-          <p>
-            The binational Luxembourg–Ghent project
-            <strong>Learning-Enhanced Two-Stage Stochastic Mixed-Integer
-            Optimization for On-Site Energy Management</strong> has been
-            accepted for funding, with a total budget of
-            <strong>€1.2 million</strong>.
-          </p>
-          <p>
-            PhD and postdoctoral positions will be opening soon.
-            <a href="mailto:gwen.maudet@gmail.com">Get in touch</a>
-            for further information.
-          </p>
-        </div>
-      </article>
-
-      <!-- Add future news items here, from newest to oldest -->
+    <!-- Add future news items here, from newest to oldest -->
 
     </div>
-  </details>
 </div>
 
 
