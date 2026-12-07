@@ -23,37 +23,18 @@
 }
 
 /* Title */
-.news-panel summary {
+/* Title */
+.news-title {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 0.5rem 1rem;
   padding: 1.1rem 1.3rem;
-  cursor: pointer;
-  list-style: none;
   font-family: "IBM Plex Sans", Arial, sans-serif;
   font-size: 1.25rem;
   font-weight: 700;
   color: var(--text);
-}
-
-.news-panel summary::-webkit-details-marker {
-  display: none;
-}
-
-.news-panel summary::after {
-  content: "+";
-  margin-left: auto;
-  font-size: 1.5rem;
-  color: var(--accent);
-}
-
-.news-panel details[open] summary::after {
-  content: "−";
-}
-
-.news-panel summary:hover {
-  color: var(--accent);
+  border-bottom: 1px solid var(--border);
 }
 
 .news-hint {
