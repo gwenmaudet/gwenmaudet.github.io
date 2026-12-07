@@ -48,7 +48,7 @@ description: "Academic profile of Gwen Maudet, postdoctoral researcher in mathem
 
 
 <div class="news-panel">
-    <h2>Experience &amp; Education</h2>
+    <h2>  Latest News</h2>
 
     <div class="news-scroll">
 <article class="news-item">
