@@ -233,7 +233,7 @@ description: "Academic profile of Gwen Maudet, postdoctoral researcher in mathem
 
 <ul>
   <li>
-    <span class="grant-date">2027–2030</span>
+    <span class="experience-date">2027–2030</span>
     <br>
     <strong>Learning-Enhanced Two-Stage Stochastic Mixed-Integer Optimization for On-Site Energy Management (LESMO)</strong>,
     <a href="https://www.fnr.lu/">FNR</a>–<a href="https://www.fwo.be/en/">FWO</a>
