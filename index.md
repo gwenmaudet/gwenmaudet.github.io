@@ -80,104 +80,49 @@ description: "Academic profile of Gwen Maudet, postdoctoral researcher in mathem
 
 
 <hr>
+<h3 id="grants">Grant Projects &amp; Proposals</h3>
 
-<section id="experience" class="page-section">
-  <h2>Experience &amp; Education</h2>
+<h4>Funded Projects</h4>
 
-  <div class="experience-list">
+<ul>
+  <li>
+    <span class="grant-date">2027–2030</span>
+    <br>
+    <strong>Learning-Enhanced Two-Stage Stochastic Mixed-Integer Optimization for On-Site Energy Management (LESMO)</strong>,
+    <a href="https://www.fnr.lu/">FNR</a>–<a href="https://www.fwo.be/en/">FWO</a>
+    bilateral funding programme.
+    <strong>Accepted for funding · Lead writer.</strong>
 
-    <article class="experience-item current">
-      <div class="experience-date">Dec. 2023 — Present</div>
-      <div class="experience-content">
-        <h3>Postdoctoral Researcher</h3>
-        <p class="experience-place">University of Luxembourg · SnT · Esch-sur-Alzette, Luxembourg</p>
-        <p>
-          <strong>Machine learning for Mixed-Integer Linear Programming.</strong>
-          Developing learning-based strategies for exact optimization solvers,
-          studying generalization across heterogeneous MILP instances, and
-          formulating networking and industrial optimization problems.
-        </p>
-        <p>
-          Teaching Master's students, supervising research projects, and
-          co-supervising PhD research within the
-          <a href="https://danoy.gforge.uni.lu/project/ultrabo/">Ultra Big Optimization</a>
-          project.
-        </p>
-      </div>
-    </article>
+    <p>
+      Binational project between the University of Luxembourg, led by
+      Grégoire Danoy, and Ghent University, in collaboration with
+      El-Houssaine Aghezzaf. The project aims to accelerate stochastic
+      MILP solving through machine learning for both exact and approximate
+      optimization methods. Awarded €1.2 million in funding across the
+      two institutions, it includes an industrial partnership with
+      Laborelec, ENGIE's R&amp;D centre, to improve the efficiency of its
+      <a href="https://www.laborelec.com/ems-solution-to-maximize-renewable-power-self-consumption/">energy management system</a>.
+    </p>
+  </li>
+</ul>
 
-    <article class="experience-item">
-      <div class="experience-date">2020–2023</div>
-      <div class="experience-content">
-        <h3>PhD in Computer Science</h3>
-        <p class="experience-place">IMT Atlantique · Rennes, France</p>
-        <p>
-          <strong>Exploiting Sensor Similarity to Enhance Data Collection in Massive IoT Networks.</strong>
-          Research on sensor similarity, energy-efficient data collection,
-          message scheduling, and redundancy reduction in large-scale IoT
-          networks. This work was founded under the industrial chair <a href="https://valadoe.wp.imt.fr">ValaDoE</a>.
-        </p>
-        <p>
-          <a href="https://hal.science/tel-04349604v1">PhD thesis</a> ·
-          <a href="https://youtu.be/0p3jmufFM1k?si=zH99MpST1HHMHA3K&amp;t=2520">PhD defense video</a>
-        </p>
-      </div>
-    </article>
+<h4>Submitted Proposals</h4>
 
-    <article class="experience-item">
-      <div class="experience-date">Apr. — Sep. 2020</div>
-      <div class="experience-content">
-        <h3>Research Intern</h3>
-        <p class="experience-place">Inria · Rennes, France</p>
-        <p>
-          <strong>Detecting bias in search engines.</strong>
-          Developed bias-detection tools and contributed to the
-          <a href="https://snide.irisa.fr">SNIDE</a> platform.
-        </p>
-      </div>
-    </article>
+<ul>
+  <li>
+    <strong>Machine Learning-Enhanced Stochastic Optimization</strong>,
+    <a href="https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships">Marie Skłodowska-Curie Actions Postdoctoral Fellowships</a>.
+    <strong>Lead writer · Under evaluation.</strong>
 
-    <article class="experience-item">
-      <div class="experience-date">2016–2020</div>
-      <div class="experience-content">
-        <h3>Engineering Degree</h3>
-        <p class="experience-place">IMT Atlantique · Nantes, France</p>
-        <p>
-        <strong>Computer Science for Decision Support.</strong>
-          Focus on computer science, machine learning, mathematical
-          optimization, and graph-based methods.
-        </p>
-      </div>
-    </article>
-
-    <article class="experience-item">
-      <div class="experience-date">Jun. — Aug. 2019</div>
-      <div class="experience-content">
-        <h3>Research Intern</h3>
-        <p class="experience-place">Acklio · Rennes, France</p>
-        <p>
-          <strong>Header compression for IoT networks.</strong>
-          Developed clustering-based methods to identify similarities
-          between transmission headers and generate compression rules
-          based on <a href="https://www.rfc-editor.org/info/rfc8724/">FC 8724</a>.
-        </p>
-      </div>
-    </article>
-
-    <article class="experience-item">
-      <div class="experience-date">2014–2016</div>
-      <div class="experience-content">
-        <h3>Preparatory Program for Engineering Schools</h3>
-        <p class="experience-place">Lycée Rabelais ·  France</p>
-        <p> <strong>Intensive  courses in mathematics and physics.</strong> Specialised in mathematics (MPSI → MP). </p>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<hr>
-
+    <p>
+      Proposal developed in collaboration with Ghent University, under the
+      supervision of El-Houssaine Aghezzaf, to integrate machine learning
+      into stochastic MILP solving, with a focus on accelerating exact
+      optimization methods. The proposal requests funding for a two-year
+      postdoctoral fellowship. Decision expected in April 2027.
+    </p>
+  </li>
+</ul>
 
 
 
