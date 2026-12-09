@@ -30,8 +30,9 @@ et elle apparaît dans Latest News à cette date, avec une étiquette selon le f
 | `_data/publications.yml`    | New paper                              |
 | `_data/experience.yml`      | New position                           |
 | `_data/grants.yml`          | Funding / Proposal submitted           |
-| `_data/supervision.yml`     | New team member                        |
-| `_data/teaching.yml`        | Teaching                               |
+| `_data/supervision.yml`     | Supervision                            |
+| `_data/teaching.yml`        | Teaching (un établissement ou un point de cours) |
+| `_data/service.yml`         | Service                                |
 | `_data/jobs.yml`            | We're hiring (tant que `status: open`) |
 
 Facultatif : `news_title:` et `news_text:` remplacent le titre et le texte générés.

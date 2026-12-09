@@ -1,3 +1,8 @@
+# Reviewing et service. Un point peut être un simple texte entre guillemets, ou, pour
+# l'annoncer dans Latest News, un bloc avec text + news_date (+ news_title facultatif) :
+#   - text: "**Reviewer** — Journal X."
+#     news_date: "2026-05"
+#     news_title: Reviewer for Journal X
 - group: Reviewing and Chairing
   items:
     - "**Shadow PC Chair** — ALGOTEL-Cores 2025; reviewer recruitment, review methodology, and paper discussions."

@@ -49,6 +49,22 @@
   {%- assign entries = entries | push: e -%}
 {%- endif -%}{%- endfor -%}
 
+{%- comment -%} Points d'enseignement (début de cours...) -> « Teaching » {%- endcomment -%}
+{%- for inst in site.data.teaching.institutions -%}{%- for part in inst.parts -%}{%- for it in part.items -%}{%- if it.news_date -%}
+  {%- capture body -%}{{ it.news_text | default: it.text | markdownify }}{%- endcapture -%}
+  {%- assign t = it.news_title | default: inst.name -%}
+  {%- capture e -%}{{ it.news_date | append: "" | slice: 0, 10 }}§{% include news-item.html date=it.news_date kind="teaching" tag="Teaching" title=t link="#teaching" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}{%- endfor -%}{%- endfor -%}
+
+{%- comment -%} Reviewing et service -> « Service » {%- endcomment -%}
+{%- for grp in site.data.service -%}{%- for it in grp.items -%}{%- if it.news_date -%}
+  {%- capture body -%}{{ it.news_text | default: it.text | markdownify }}{%- endcapture -%}
+  {%- assign t = it.news_title | default: grp.group -%}
+  {%- capture e -%}{{ it.news_date | append: "" | slice: 0, 10 }}§{% include news-item.html date=it.news_date kind="service" tag="Service" title=t link="#service" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}{%- endfor -%}
+
 {%- comment -%} Postes ouverts -> « We're hiring » {%- endcomment -%}
 {%- for job in site.data.jobs -%}{%- if job.news_date and job.status == "open" -%}
   {%- capture body -%}{%- if job.news_text -%}{{ job.news_text | markdownify }}{%- else -%}<p>{{ job.summary }}{% unless job.deadline contains "TBD" %} Apply by {{ job.deadline }}.{% endunless %}</p>{%- endif -%}{%- endcapture -%}

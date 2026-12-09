@@ -1,3 +1,4 @@
+# dates : affiché dans la section (années seulement).
 # news_date: AAAA-MM-JJ (ou AAAA-MM) sur une personne -> actualité « Supervision » dans Latest News.
 # Encadrement, par groupe. Ajouter une personne = ajouter 3 lignes.
 - group: PhD Students
@@ -5,12 +6,12 @@
     - dates: 2023–Present
       name: Alisa Vorokhta
       topic: Machine learning for improving lower-bound computation.
-    - dates: Feb. 2026–Present
+    - dates: 2026–Present
       name: Simon Renard
       news_date: "2026-02"
       news_title: Started working with Simon Renard
       topic: Enhancing solver branching strategies through machine learning.
-    - dates: Mar. 2026
+    - dates: 2026
       name: Muhammad Arslan Tariq
       news_date: "2026-03"
       news_title: Started working with Muhammad Arslan Tariq

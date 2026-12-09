@@ -22,10 +22,13 @@
     Hybrid exact and approximate optimization methods, enhanced by machine learning,
     for industrial energy management under uncertainty.
   description: |
-    Part of **LESMO**, a Luxembourg–Ghent project (FNR–FWO) with Laborelec, ENGIE's R&D centre.
-    Industrial energy management systems must decide how to store, buy and consume energy
-    under uncertain prices, production and demand: large **two-stage stochastic mixed-integer
-    programs**. The PhD will combine exact and approximate methods, enhanced by machine learning,
+    **The project.** LESMO is a binational Luxembourg–Ghent project (FNR–FWO), with Laborelec,
+    ENGIE's R&D centre, as industrial partner. Industrial energy management systems must decide
+    how to store, buy and consume energy under uncertain prices, production and demand, which
+    leads to large **two-stage stochastic mixed-integer programs**. LESMO uses machine learning
+    to solve them faster, with both exact and approximate methods.
+
+    **Topic.** The PhD will combine exact and approximate methods, enhanced by machine learning,
     into hybrid solution frameworks, and validate them on real industrial instances.
 
     **Profile:** Master's degree in computer science, applied mathematics, operations research
@@ -42,7 +45,7 @@
   status: open
   type: Postdoc
   project: LESMO
-  title: "Postdoc position: approximate methods and language models for stochastic MILP"
+  title: "Postdoc position: large language models for approximate solving of stochastic MILP"
   news_date: 2026-12-09
   location: University of Luxembourg (SnT, PCOG)
   start: To be determined (TBD)
@@ -50,15 +53,17 @@
   salary: About €4,600 net per month (Luxembourg)
   deadline: To be determined (TBD)
   summary: >-
-    Approximate methods for large-scale stochastic mixed-integer programs, combining
-    metaheuristics with small language models. The topic is still quite open.
+    Large language models for approximate solution methods in stochastic optimization.
+    The topic is still quite open.
   description: |
-    Part of **LESMO**, a Luxembourg–Ghent project (FNR–FWO) with Laborelec, ENGIE's R&D centre,
-    on solving large stochastic mixed-integer programs from industrial energy management.
-    The postdoc will work on **approximate methods and language models**, for example
-    metaheuristics such as GRASP that exploit the linear relaxation, and small Transformers
-    trained to generate high-quality solutions. The exact direction is **still quite open**
-    and will be shaped with the successful candidate.
+    **The project.** LESMO is a binational Luxembourg–Ghent project (FNR–FWO), with Laborelec,
+    ENGIE's R&D centre, as industrial partner. Industrial energy management systems must decide
+    how to store, buy and consume energy under uncertain prices, production and demand, which
+    leads to large **two-stage stochastic mixed-integer programs**. LESMO uses machine learning
+    to solve them faster, with both exact and approximate methods.
+
+    **Topic.** Use large language models to design approximate solution methods for these
+    problems. The exact direction is still quite open and will be shaped with the candidate.
 
     **Profile:** PhD in computer science, operations research or applied mathematics, with
     experience in metaheuristics, mixed-integer programming or deep learning.

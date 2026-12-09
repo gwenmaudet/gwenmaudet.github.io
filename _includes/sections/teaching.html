@@ -22,7 +22,7 @@
   {%- if part.items %}
   <ul>
     {%- for it in part.items %}
-    <li>{{ it | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+    <li>{% assign txt = it %}{% if it.text %}{% assign txt = it.text %}{% endif %}{{ txt | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
     {%- endfor %}
   </ul>
   {%- endif %}

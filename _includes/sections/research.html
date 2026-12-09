@@ -28,17 +28,19 @@
   {%- assign grants = site.data.grants | where: "status", parts[0] -%}
   {%- if grants.size > 0 %}
 <h4>{{ parts[1] }}</h4>
-<ul>
+<div class="experience-list grant-list">
   {%- for gr in grants %}
-  <li>
-    {% if gr.dates %}<span class="experience-date">{{ gr.dates }}</span>{% endif %}
-    <strong>{{ gr.title }}</strong>,
-    {{ gr.programme | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-    <strong>{{ gr.role }}</strong>
-    {{ gr.description | markdownify }}
-  </li>
+  <article class="experience-item{% if gr.status == 'funded' %} current{% endif %}">
+    <div class="experience-date">{% if gr.dates %}{{ gr.dates }}{% else %}Under evaluation{% endif %}</div>
+    <div class="experience-content">
+      <h3>{{ gr.title }}</h3>
+      <p class="experience-place">{{ gr.programme | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+      <p class="grant-role">{{ gr.role }}</p>
+      {{ gr.description | markdownify }}
+    </div>
+  </article>
   {%- endfor %}
-</ul>
+</div>
   {%- endif -%}
 {%- endfor %}
 

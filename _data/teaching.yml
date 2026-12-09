@@ -1,3 +1,7 @@
+# Pour annoncer un cours dans Latest News, écris le point sous forme de bloc :
+#   - text: "**Winter 2026:** 6 × 1.5-hour lectures · 60 students."
+#     news_date: "2026-09"
+#     news_title: Teaching Optimization at the University of Luxembourg
 # news_date + news_text sur un établissement -> actualité « Teaching » dans Latest News.
 # Enseignement.
 # themes : les mots-clés affichés en haut de la section.

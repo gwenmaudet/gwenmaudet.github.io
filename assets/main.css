@@ -1330,3 +1330,26 @@ img {
   color: #fff;
   opacity: 0.9;
 }
+
+/* Grant projects: same timeline layout as Experience */
+.grant-list .experience-content h3 {
+  font-size: 1.05rem;
+  line-height: 1.4;
+}
+
+.grant-role {
+  display: inline-block;
+  margin: 0.2rem 0 0.6rem 0;
+  padding: 0.1rem 0.6rem;
+
+  color: var(--accent);
+  background: var(--accent-light);
+  border-radius: 999px;
+
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.news-tag-service, .news-tag-teaching, .news-tag-team {
+  color: var(--muted);
+}
