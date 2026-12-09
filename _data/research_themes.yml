@@ -43,13 +43,14 @@
     Energy management in a company: decide every 15 minutes when to consume and when to
     store energy from a battery and solar panels.
 
-- title: Mapping the space of MILP instances
+- title: Instance similarity in MILP
   text: >-
-    Instances of the same class share structural properties and respond to the same exact
-    or inexact methods. I work on a better partition of the space of MILP instances, and
-    beyond.
+    Learned solver policies are mostly tested across instance sizes, while structural
+    differences are the main obstacle to generalization. I aim to use instance-distance measures
+    to evaluate this generalization rigorously, and to build portfolios of policies, each
+    trained on a group of similar instances and chosen for a new instance by similarity.
   image: /assets/img/instance-space.png
   alt: Left, hand-made instance classes covering only parts of the MIP space; right, an ideal partition covering the whole space without overlap
   caption: >-
-    Hand-made instance classes today (left) versus an ideal partition covering all MILPs
-    without overlap (right).
+    Hand-made instance classes today (left) versus an ideal partition of all MILPs into
+    groups of structurally similar instances (right).
