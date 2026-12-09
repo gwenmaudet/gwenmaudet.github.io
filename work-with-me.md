@@ -25,10 +25,12 @@ I am open to:
 <div class="theme-grid">
 {%- for th in site.data.research_themes %}
   <article class="theme-card{% if th.wide %} theme-wide{% endif %}">
-    {% if th.image %}<a href="{{ th.image | relative_url }}"><img src="{{ th.image | relative_url }}" alt="{{ th.alt | default: th.title }}" loading="lazy"></a>{% if th.caption %}<p class="theme-caption">{{ th.caption }}</p>{% endif %}{% endif %}
     <h3>{{ th.title }}</h3>
     <p>{{ th.text }}</p>
-    {% if th.keywords %}<div class="teaching-keywords">{% for k in th.keywords %}<span>{{ k }}</span>{% endfor %}</div>{% endif %}
+    {% if th.image %}<figure class="theme-figure">
+      <a href="{{ th.image | relative_url }}"><img src="{{ th.image | relative_url }}" alt="{{ th.alt | default: th.title }}" loading="lazy"></a>
+      {% if th.caption %}<figcaption>{{ th.caption }}</figcaption>{% endif %}
+    </figure>{% endif %}
   </article>
 {%- endfor %}
 </div>

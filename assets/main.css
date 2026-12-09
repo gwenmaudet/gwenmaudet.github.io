@@ -1505,3 +1505,22 @@ a.nav-highlight:hover { opacity: 0.9; }
   line-height: 1.45;
   color: var(--muted, #6b6b6b);
 }
+
+/* Research themes: image + real caption at the bottom of the card */
+.theme-figure {
+  margin: auto 0 0 0;          /* pushes the figure to the bottom of the card */
+  padding-top: 0.6rem;
+}
+
+.theme-figure figcaption {
+  margin-top: 0.45rem;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.45;
+  text-align: center;
+  color: #6b6b6b;
+}
+
+@media (max-width: 650px) {
+  .theme-wide img { height: auto; }
+}
