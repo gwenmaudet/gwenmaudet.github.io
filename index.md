@@ -39,7 +39,7 @@ description: "Academic profile of Gwen Maudet, postdoctoral researcher in mathem
   <div class="section-label">Research profile</div>
   <p>
     Mathematical modelling · Combinatorial optimization · Machine learning
-    for exact solvers · MILP instance similarity · Massive IoT - caca
+    for exact solvers · MILP instance similarity · Massive IoT
   </p>
 </div>
 
