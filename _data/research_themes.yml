@@ -1,58 +1,55 @@
-# Thèmes de recherche affichés sur la page Work with me.
+# Thèmes de recherche affichés sur la page Work with me (3 cartes par ligne).
 # Ordre d'affichage dans chaque carte : titre, texte, image, légende.
-# wide: true -> la carte prend toute la largeur.
 # image : chemin d'une image dans assets/img/ ; caption : légende (décrit l'image).
 - title: Redefining solver components
   text: >-
-    Exact solvers rely on many components: cutting planes, branching, search strategies,
-    backdoors and more. I revisit these components in a very broad sense, often by
-    learning how they should make their decisions.
+    Exact solvers are built from many components: cutting planes, branching, search
+    strategies, backdoors. I redefine these components in a broad sense, often by learning
+    how they should make their decisions.
   image: /assets/img/cut-selection.svg
   alt: Candidate cutting planes separating the LP optimum, each with a quality score
   caption: >-
-    Several candidate cuts are proposed; a scoring method (ML) rates each of them, and the
-    best cut is added to the problem.
+    Cut selection: candidate cuts are scored by a learned function, and the best one is
+    added to the problem.
 
 - title: Heuristics and genetic programming
   text: >-
-    Heuristics, metaheuristics and hyper-heuristics are important tools for optimization
-    and can also be used in other fields. They can be used in many ways: directly to solve
-    a problem, or to guide another solution method.
+    Heuristics, metaheuristics and hyper-heuristics are key tools in optimization and
+    beyond. I use them either to solve problems directly or to guide another solution
+    method.
   image: /assets/img/gp-framework.png
   alt: Genetic programming framework evolving scoring functions evaluated inside SCIP
   caption: >-
-    Genetic programming evolves a scoring function for the node comparator (nodecomp) of
-    SCIP, which chooses the next node to explore in the branch-and-bound.
+    Genetic programming evolves the node-selection rule of SCIP, which picks the next node
+    to explore in branch-and-bound.
 
 - title: Stochastic optimization and machine learning
   text: >-
-    I work on stochastic optimization and on making its solution methods more efficient
-    with machine learning.
+    Two-stage stochastic programs are hard to solve exactly. I work on making their
+    solution methods more efficient with machine learning.
   image: /assets/img/stochastic-context.png
   alt: L-shaped and progressive hedging decomposition methods for two-stage stochastic optimization
   caption: >-
-    Two exact solution frameworks for two-stage stochastic optimization: the L-shaped method
-    (left) and progressive hedging (right).
+    Two exact frameworks for two-stage stochastic optimization: L-shaped (left) and
+    progressive hedging (right).
 
 - title: Industrial problems
   text: >-
-    I aim to work on all kinds of applied industrial problems: energy, networks,
-    Industry 4.0 and more.
+    Real applications bring the hardest and most interesting models. I aim to work on all
+    kinds of industrial problems: energy, networks, Industry 4.0 and more.
   image: /assets/img/lesmo-energy.png
   alt: Energy flows between solar panels, a battery, the grid and an industrial site
   caption: >-
-    Energy management system of a company: a battery and solar panels lower the electricity
-    bill, by deciding in real time (every 15 minutes) when to consume and when to store
-    energy.
+    Energy management in a company: decide every 15 minutes when to consume and when to
+    store energy from a battery and solar panels.
 
 - title: Mapping the space of MILP instances
-  wide: true
   text: >-
-    I work on a better partition of the space of MILP instances (and beyond). Instances of
-    the same class share particular structural properties, and the same exact or inexact
-    solution methods work well on them.
+    Instances of the same class share structural properties and respond to the same exact
+    or inexact methods. I work on a better partition of the space of MILP instances, and
+    beyond.
   image: /assets/img/instance-space.png
   alt: Left, hand-made instance classes covering only parts of the MIP space; right, an ideal partition covering the whole space without overlap
   caption: >-
-    Left: the existing partition of the space into hand-made instance classes. Right: the
-    ideal partition, which covers every MILP representation without overlap.
+    Hand-made instance classes today (left) versus an ideal partition covering all MILPs
+    without overlap (right).

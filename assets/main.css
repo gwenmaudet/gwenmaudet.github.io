@@ -1524,3 +1524,20 @@ a.nav-highlight:hover { opacity: 0.9; }
 @media (max-width: 650px) {
   .theme-wide img { height: auto; }
 }
+
+/* Research themes: 3 equal cards per row, small captions */
+.theme-grid { grid-template-columns: repeat(3, 1fr); gap: 1.2rem; }
+.theme-card { padding: 1rem 1rem 1.1rem 1rem; }
+.theme-card h3 { font-size: 1.1rem; }
+.theme-card p { font-size: 0.95rem; line-height: 1.55; }
+.theme-card img, .theme-wide img { height: 170px; }
+.theme-figure figcaption { font-size: 0.75rem; line-height: 1.4; margin-top: 0.4rem; }
+
+@media (max-width: 1000px) {
+  .theme-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 650px) {
+  .theme-grid { grid-template-columns: 1fr; }
+  .theme-card img, .theme-wide img { height: auto; max-height: 260px; }
+}
