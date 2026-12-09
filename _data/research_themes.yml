@@ -45,10 +45,9 @@
 
 - title: Instance similarity in MILP
   text: >-
-    Learned solver policies are mostly tested across instance sizes, while structural
-    differences are the main obstacle to generalization. I aim to use instance-distance measures
-    to evaluate this generalization rigorously, and to build portfolios of policies, each
-    trained on a group of similar instances and chosen for a new instance by similarity.
+    Structural differences between instances are a major obstacle for learned solvers. I aim
+    to use instance similarity to evaluate their generalization and to pick the right
+    strategy for each new instance.
   image: /assets/img/instance-space.png
   alt: Left, hand-made instance classes covering only parts of the MIP space; right, an ideal partition covering the whole space without overlap
   caption: >-
