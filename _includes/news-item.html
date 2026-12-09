@@ -1,0 +1,8 @@
+<article class="news-item">
+      <div class="news-date">{{ include.date | date: "%-d %B %Y" }}</div>
+      <div class="news-content">
+        <span class="news-tag news-tag-{{ include.kind }}">{{ include.tag }}</span>
+        <h4>{% if include.link %}<a href="{{ include.link }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}</h4>
+        {{ include.body }}
+      </div>
+    </article>
