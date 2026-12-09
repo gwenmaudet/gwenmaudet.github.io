@@ -13,8 +13,7 @@ I work on **mathematical optimization and machine learning**: learning for exact
 solvers, metaheuristics, stochastic optimization, and their industrial applications.
 I am open to:
 
-- **Master's theses and internships** on these topics. Send me a short email with your CV,
-  your transcripts and the subjects that interest you.
+- **Master's theses and internships** on these topics. Send me a short email with your CV and the subjects that interest you.
 - **Research collaborations** with academic teams and companies: joint projects, visits,
   co-supervision and grant proposals.
 - **PhD and postdoctoral positions**, when funding is available (see below).
@@ -36,12 +35,10 @@ I am open to:
       {% if job.location %}<dt>Location</dt><dd>{{ job.location }}</dd>{% endif %}
       {% if job.start %}<dt>Start</dt><dd>{{ job.start }}</dd>{% endif %}
       {% if job.duration %}<dt>Duration</dt><dd>{{ job.duration }}</dd>{% endif %}
+      {% if job.salary %}<dt>Salary</dt><dd>{{ job.salary }}</dd>{% endif %}
       {% if job.deadline %}<dt>Apply by</dt><dd>{{ job.deadline }}</dd>{% endif %}
     </dl>
-    <details>
-      <summary>Read the full description</summary>
-      {{ job.description | markdownify }}
-    </details>
+    {{ job.description | markdownify }}
   </article>
 {%- endfor %}
 </div>
@@ -54,11 +51,3 @@ I am open to:
   <a href="{{ p.linkedin }}">LinkedIn</a> · <a href="{{ p.orcid }}">ORCID</a>
 </p>
 </section>
-
-<script>
-  // Ouvre automatiquement la description quand on arrive via un lien /work-with-me/#id
-  if (location.hash) {
-    var el = document.getElementById(location.hash.slice(1));
-    if (el) { var d = el.querySelector('details'); if (d) d.open = true; }
-  }
-</script>

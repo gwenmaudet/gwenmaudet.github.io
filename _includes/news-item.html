@@ -1,5 +1,6 @@
-<article class="news-item">
-      <div class="news-date">{{ include.date | date: "%-d %B %Y" }}</div>
+{%- assign d = include.date | append: "" | slice: 0, 10 -%}
+<article class="news-item" data-date="{{ d }}">
+      <div class="news-date">{% if d.size == 7 %}{{ d | append: "-01" | date: "%B %Y" }}{% else %}{{ d | date: "%-d %B %Y" }}{% endif %}</div>
       <div class="news-content">
         <span class="news-tag news-tag-{{ include.kind }}">{{ include.tag }}</span>
         <h4>{% if include.link %}<a href="{{ include.link }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}</h4>

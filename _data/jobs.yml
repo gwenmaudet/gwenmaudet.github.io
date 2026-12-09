@@ -2,131 +2,66 @@
 #
 # status: open    -> affiché dans le bandeau d'accueil et dans « Open positions »
 # status: closed  -> masqué partout (garde le bloc pour l'historique)
+# salary          -> salaire affiché dans la fiche (facultatif)
 # news_date       -> date à laquelle le poste apparaît dans Latest News (« We're hiring »)
 # description     -> texte complet en Markdown, après « description: | ».
 #                    Garde au moins 4 espaces au début de chaque ligne.
-# Les champs marqués TODO sont à compléter avant de publier.
 
 - id: phd-lesmo
   status: open
   type: PhD
   project: LESMO
   title: "PhD position: ML-enhanced exact and approximate methods for two-stage stochastic optimization"
-  news_date: 2026-12-09        # TODO : mets la date de mise en ligne
-  location: University of Luxembourg (SnT, PCOG), Esch-sur-Alzette, with research stays at Ghent University
-  start: TODO (e.g. 2027)
-  duration: TODO (e.g. 3 to 4 years)
-  deadline: TODO (e.g. 2027-03-31)
+  news_date: 2026-12-09
+  location: University of Luxembourg (SnT, PCOG), with research stays at Ghent University
+  start: To be determined (TBD)
+  duration: 4 years
+  salary: About €2,700 net per month (Luxembourg)
+  deadline: To be determined (TBD)
   summary: >-
-    PhD on hybrid exact and approximate optimization methods, enhanced by machine learning,
-    for industrial two-stage stochastic energy management problems, with real instances
-    from Laborelec (ENGIE R&D).
+    Hybrid exact and approximate optimization methods, enhanced by machine learning,
+    for industrial energy management under uncertainty.
   description: |
-    #### The project
+    Part of **LESMO**, a Luxembourg–Ghent project (FNR–FWO) with Laborelec, ENGIE's R&D centre.
+    Industrial energy management systems must decide how to store, buy and consume energy
+    under uncertain prices, production and demand: large **two-stage stochastic mixed-integer
+    programs**. The PhD will combine exact and approximate methods, enhanced by machine learning,
+    into hybrid solution frameworks, and validate them on real industrial instances.
 
-    This PhD is part of **LESMO** (*Learning-Enhanced Two-Stage Stochastic
-    Mixed-Integer Optimization for On-Site Energy Management*), a binational
-    FNR–FWO project between the University of Luxembourg and Ghent University,
-    with Laborelec, ENGIE's R&D centre, as industrial partner.
+    **Profile:** Master's degree in computer science, applied mathematics, operations research
+    or a related field; strong programming skills. Experience in optimization or machine
+    learning is a plus.
 
-    Industrial sites increasingly combine their own energy production (solar, wind),
-    energy bought from the grid, and storage. An Energy Management System (EMS) decides
-    every few minutes how much energy to store, buy and consume. Because prices,
-    production and demand are uncertain, these decisions are naturally modelled as
-    **two-stage stochastic mixed-integer programs**, which are very hard to solve at
-    industrial scale. LESMO uses machine learning to speed up both exact solvers and
-    metaheuristics, and combines them into hybrid frameworks.
+    **Supervision:** Grégoire Danoy (University of Luxembourg), El-Houssaine Aghezzaf
+    (Ghent University) and Gwen Maudet.
 
-    #### Topic
-
-    The PhD focuses on the integration of exact and approximate optimization methods for
-    industrial two-stage stochastic problems, and on their hybridization within unified
-    solution frameworks. In particular, you will:
-
-    - model industrial two-stage stochastic EMS instances, capturing uncertainty in internal
-      energy production, external supply and factory consumption;
-    - apply the exact, approximate and hybrid methods developed in the project to these
-      industrial scenarios;
-    - adapt and validate ML-enhanced solver components on real industrial instances;
-    - assess the impact of hybridization strategies on computational performance and solution
-      quality.
-
-    #### Profile
-
-    - A Master's degree in computer science, applied mathematics, operations research, or a
-      closely related field.
-    - Experience in one or more of the following is a plus: stochastic optimization, exact or
-      approximate algorithm design and tuning, machine learning (e.g. recurrent neural networks,
-      language models, learning-based optimization).
-    - Strong programming skills and an interest in interdisciplinary research at the intersection
-      of optimization and artificial intelligence.
-
-    #### Supervision and environment
-
-    You will be supervised by **Grégoire Danoy** (University of Luxembourg), **El-Houssaine
-    Aghezzaf** (Ghent University) and **Gwen Maudet**. You will join the Doctoral Programme in
-    Computer Science and Computer Engineering of the University of Luxembourg, with access to
-    transferable-skills training, conferences and summer schools, and research stays at
-    Ghent University.
-
-    #### How to apply
-
-    TODO: confirm the procedure. Send your CV, a short motivation letter and your Master's
-    transcripts to [ggwen.maudet@gmail.com](mailto:ggwen.maudet@gmail.com).
+    **How to apply:** send your CV and a short motivation letter to
+    [ggwen.maudet@gmail.com](mailto:ggwen.maudet@gmail.com).
 
 - id: postdoc-lesmo
   status: open
   type: Postdoc
   project: LESMO
-  title: "Postdoc position: approximate methods and language models for large-scale stochastic MILP"
-  news_date: 2026-12-09        # TODO : mets la date de mise en ligne
-  location: University of Luxembourg (SnT, PCOG), Esch-sur-Alzette
-  start: TODO
-  duration: TODO
-  deadline: TODO
+  title: "Postdoc position: approximate methods and language models for stochastic MILP"
+  news_date: 2026-12-09
+  location: University of Luxembourg (SnT, PCOG)
+  start: To be determined (TBD)
+  duration: 2 years
+  salary: About €4,600 net per month (Luxembourg)
+  deadline: To be determined (TBD)
   summary: >-
-    Postdoc on approximate methods for large-scale stochastic mixed-integer programs,
-    combining metaheuristics with language models. The exact research directions remain open.
+    Approximate methods for large-scale stochastic mixed-integer programs, combining
+    metaheuristics with small language models. The topic is still quite open.
   description: |
-    #### The project
+    Part of **LESMO**, a Luxembourg–Ghent project (FNR–FWO) with Laborelec, ENGIE's R&D centre,
+    on solving large stochastic mixed-integer programs from industrial energy management.
+    The postdoc will work on **approximate methods and language models**, for example
+    metaheuristics such as GRASP that exploit the linear relaxation, and small Transformers
+    trained to generate high-quality solutions. The exact direction is **still quite open**
+    and will be shaped with the successful candidate.
 
-    This position is part of **LESMO** (*Learning-Enhanced Two-Stage Stochastic
-    Mixed-Integer Optimization for On-Site Energy Management*), a binational
-    FNR–FWO project between the University of Luxembourg and Ghent University,
-    with Laborelec, ENGIE's R&D centre, as industrial partner. The project uses machine
-    learning to accelerate the solving of two-stage stochastic mixed-integer programs arising
-    in industrial energy management.
+    **Profile:** PhD in computer science, operations research or applied mathematics, with
+    experience in metaheuristics, mixed-integer programming or deep learning.
 
-    #### Topic: approximate methods
-
-    Exact methods quickly become too slow on large stochastic MIPs, where many scenarios must
-    be solved. The postdoc focuses on **approximate methods and language models**. The topic is
-    still quite open and will be shaped with the successful candidate; the starting points
-    described in the project are:
-
-    - **Generalized GRASP.** Extend the GRASP metaheuristic so that, for each fractional variable
-      of the linear relaxation, the construction phase can fix it, or restrict it to a lower or upper
-      domain. Each partial decision defines a restricted MIP subproblem evaluated through
-      relaxation bounds, producing promising solution subspaces rather than single solutions.
-    - **Solution corpora.** Use this process to generate large volumes of high-quality solutions
-      from deterministic and multi-scenario resolutions.
-    - **Tiny specialized language models.** Train small decoder-only Transformers (10–50 million
-      parameters) with a custom tokenizer, on these corpora, to directly generate feasible
-      high-quality solutions for a given instance or scenario, with validation and repair mechanisms.
-    - **Validation** from single deterministic scenarios to full stochastic instances, on literature
-      benchmarks and on realistic energy management instances from Laborelec.
-
-    Hybridization with exact methods is carried out by the PhD student and Gwen Maudet; the
-    postdoc will collaborate with them so that the approximate methods can be plugged into
-    the project's hybrid framework.
-
-    #### Profile
-
-    TODO: confirm. A PhD in computer science, operations research or applied mathematics, with
-    experience in metaheuristics or mixed-integer programming and in deep learning (Transformers,
-    sequence models). Strong programming skills in Python.
-
-    #### How to apply
-
-    TODO: confirm the procedure. Send your CV, a list of publications and a short motivation
-    letter to [ggwen.maudet@gmail.com](mailto:ggwen.maudet@gmail.com).
+    **How to apply:** send your CV and a short motivation letter to
+    [ggwen.maudet@gmail.com](mailto:ggwen.maudet@gmail.com).

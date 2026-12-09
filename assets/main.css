@@ -1302,3 +1302,31 @@ img {
 .social-links a { font-size: 1.05rem; }
 .tldr p { font-size: 1.15rem; }
 .footer-copyright { opacity: 0.8; font-size: 0.85rem; }
+
+/* =========================================================
+   Menu: sections on the left, "Work with me" alone on the right
+   ========================================================= */
+
+.nav-name { margin-right: 0; }
+
+.nav-links {
+  flex: 1;
+  justify-content: flex-start;
+}
+
+.nav-links a.nav-highlight {
+  margin-left: auto;
+  padding: 0.4rem 1rem;
+
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 999px;
+
+  font-weight: 700;
+}
+
+.nav-links a.nav-highlight:hover {
+  color: #fff;
+  opacity: 0.9;
+}

@@ -35,7 +35,7 @@ et elle apparaît dans Latest News à cette date, avec une étiquette selon le f
 | `_data/jobs.yml`            | We're hiring (tant que `status: open`) |
 
 Facultatif : `news_title:` et `news_text:` remplacent le titre et le texte générés.
-Les 8 actualités les plus récentes sont affichées (réglable en haut de `_includes/sections/news.html`).
+Les actualités des 12 derniers mois sont affichées (15 au maximum) (réglable en haut de `_includes/sections/news.html`). La date peut être `AAAA-MM-JJ` ou seulement `AAAA-MM`.
 
 ## Règles du format YAML
 

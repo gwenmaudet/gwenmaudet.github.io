@@ -1,4 +1,4 @@
-# news_date: AAAA-MM-JJ sur une publication -> actualité « New paper » dans Latest News.
+# news_date : date de la nouvelle (« AAAA-MM-JJ », ou « AAAA-MM » si tu ne connais que le mois).
 # Publications, rangées par catégorie (dans l'ordre d'affichage).
 # Dans « authors », « G. Maudet » est mis en gras automatiquement.
 # links : autant de liens que tu veux (Link, HAL, PDF, Code, Slides...).
@@ -17,6 +17,7 @@
   items:
     - authors: A. Vorokhta, G. Maudet, G. Danoy
       title: Selecting the Best Lower-Bound Strategy in a Branch-and-Bound Algorithm Using Genetic Programming
+      news_date: "2026-01"
       venue: International Workshop on Big Optimization
       year: 2026
       links:
@@ -54,20 +55,24 @@
   items:
     - authors: M. Da Cunha, G. Maudet, G. Danoy
       title: Cutting Plane Selection for Mixed-Integer Linear Programming Using Genetic Programming
+      news_date: "2026-04"
       prefix: Extended Abstract
       venue: Conference on Optimisation and Learning
       year: 2026
     - authors: B. Blé, G. Maudet, G. Danoy
       title: Distance-based Portfolio Learning for Mixed-Integer Programming
+      news_date: "2026-04"
       prefix: Extended Abstract
       venue: Conference on Optimisation and Learning
       year: 2026
     - authors: G. Maudet, G. Danoy
       title: Une Distance pour les Instances de Programmation Linéaire en Nombres Entiers Mixtes
+      news_date: "2026-02"
       venue: ROADEF
       year: February 2026
     - authors: G. Maudet, G. Danoy
       title: A Distance Metric for Mixed Integer Programming Instances
+      news_date: "2026-02"
       venue: ORBEL
       year: February 2026
     - authors: A. Vorokhta, G. Maudet, G. Danoy
