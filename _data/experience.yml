@@ -1,0 +1,65 @@
+# news_date: AAAA-MM-JJ sur une entrée -> actualité « New position » dans Latest News.
+# Expérience et formation, de la plus récente à la plus ancienne.
+# current: true met en avant le poste actuel.
+- dates: Dec. 2023 — Present
+  title: Postdoctoral Researcher
+  place: University of Luxembourg · SnT · Esch-sur-Alzette, Luxembourg
+  current: true
+  paragraphs:
+    - >-
+      **Machine learning for Mixed-Integer Linear Programming.**
+      Developing learning-based strategies for exact optimization solvers,
+      studying generalization across heterogeneous MILP instances, and
+      formulating networking and industrial optimization problems.
+    - >-
+      Teaching Master's students, supervising research projects, and
+      co-supervising PhD research within the
+      [Ultra Big Optimization](https://danoy.gforge.uni.lu/project/ultrabo/) project.
+
+- dates: 2020–2023
+  title: PhD in Computer Science
+  place: IMT Atlantique · Rennes, France
+  paragraphs:
+    - >-
+      **Exploiting Sensor Similarity to Enhance Data Collection in Massive IoT Networks.**
+      Research on sensor similarity, energy-efficient data collection,
+      message scheduling, and redundancy reduction in large-scale IoT
+      networks. This work was founded under the industrial chair [ValaDoE](https://valadoe.wp.imt.fr).
+    - >-
+      [PhD thesis](https://hal.science/tel-04349604v1) ·
+      [PhD defense video](https://youtu.be/0p3jmufFM1k?si=zH99MpST1HHMHA3K&t=2520)
+
+- dates: Apr. — Sep. 2020
+  title: Research Intern
+  place: Inria · Rennes, France
+  paragraphs:
+    - >-
+      **Detecting bias in search engines.**
+      Developed bias-detection tools and contributed to the
+      [SNIDE](https://snide.irisa.fr) platform.
+
+- dates: 2016–2020
+  title: Engineering Degree
+  place: IMT Atlantique · Nantes, France
+  paragraphs:
+    - >-
+      **Computer Science for Decision Support.**
+      Focus on computer science, machine learning, mathematical
+      optimization, and graph-based methods.
+
+- dates: Jun. — Aug. 2019
+  title: Research Intern
+  place: Acklio · Rennes, France
+  paragraphs:
+    - >-
+      **Header compression for IoT networks.**
+      Developed clustering-based methods to identify similarities
+      between transmission headers and generate compression rules
+      based on [RFC 8724](https://www.rfc-editor.org/info/rfc8724/).
+
+- dates: 2014–2016
+  title: Preparatory Program for Engineering Schools
+  place: Lycée Rabelais · France
+  paragraphs:
+    - >-
+      **Intensive courses in mathematics and physics.** Specialised in mathematics (MPSI → MP).

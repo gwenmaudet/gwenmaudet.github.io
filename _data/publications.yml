@@ -1,0 +1,105 @@
+# news_date: AAAA-MM-JJ sur une publication -> actualité « New paper » dans Latest News.
+# Publications, rangées par catégorie (dans l'ordre d'affichage).
+# Dans « authors », « G. Maudet » est mis en gras automatiquement.
+# links : autant de liens que tu veux (Link, HAL, PDF, Code, Slides...).
+
+- category: International Journals
+  items:
+    - authors: P. Maillé, G. Maudet, M. Simon, B. Tuffin
+      title: Are Search Engines Biased? Detecting and Reducing Bias using Meta Search Engines
+      venue: Electronic Commerce Research and Applications
+      year: 2022
+      rank: "SJR: Q1"
+      links:
+        Link: https://doi.org/10.1016/j.elerap.2022.101132
+
+- category: International Conferences
+  items:
+    - authors: A. Vorokhta, G. Maudet, G. Danoy
+      title: Selecting the Best Lower-Bound Strategy in a Branch-and-Bound Algorithm Using Genetic Programming
+      venue: International Workshop on Big Optimization
+      year: 2026
+      links:
+        Link: https://link.springer.com/chapter/10.1007/978-3-032-15455-2_4
+    - authors: G. Maudet, G. Danoy
+      title: A Distance Metric for Mixed Integer Programming Instances
+      venue: European Conference on Artificial Intelligence
+      year: 2025
+      rank: "CORE: A"
+      links:
+        Link: https://ebooks.iospress.nl/doi/10.3233/FAIA250894
+    - authors: G. Maudet, G. Danoy
+      title: Search Strategy Generation for Branch and Bound Using Genetic Programming
+      venue: Association for the Advancement of Artificial Intelligence
+      year: 2025
+      rank: "CORE: A*"
+      links:
+        Link: https://ojs.aaai.org/index.php/AAAI/article/view/33229
+    - authors: G. Maudet, M. Batton-Hubert, P. Maillé, L. Toutain
+      title: Energy Efficient Message Scheduling with Redundancy Control for Massive IoT Monitoring
+      venue: IEEE WCNC
+      year: 2023
+      rank: "CORE: B"
+      links:
+        Link: https://ieeexplore.ieee.org/abstract/document/10118910
+    - authors: G. Maudet, M. Batton-Hubert, P. Maillé, L. Toutain
+      title: "Emission Scheduling Strategies for Massive-IoT: Implementation and Performance Optimization"
+      venue: IEEE/IFIP NOMS
+      year: 2022
+      rank: "CORE: B"
+      links:
+        Link: https://ieeexplore.ieee.org/document/9789769
+
+- category: Extended Abstracts and National Conferences
+  items:
+    - authors: M. Da Cunha, G. Maudet, G. Danoy
+      title: Cutting Plane Selection for Mixed-Integer Linear Programming Using Genetic Programming
+      prefix: Extended Abstract
+      venue: Conference on Optimisation and Learning
+      year: 2026
+    - authors: B. Blé, G. Maudet, G. Danoy
+      title: Distance-based Portfolio Learning for Mixed-Integer Programming
+      prefix: Extended Abstract
+      venue: Conference on Optimisation and Learning
+      year: 2026
+    - authors: G. Maudet, G. Danoy
+      title: Une Distance pour les Instances de Programmation Linéaire en Nombres Entiers Mixtes
+      venue: ROADEF
+      year: February 2026
+    - authors: G. Maudet, G. Danoy
+      title: A Distance Metric for Mixed Integer Programming Instances
+      venue: ORBEL
+      year: February 2026
+    - authors: A. Vorokhta, G. Maudet, G. Danoy
+      title: "Generating LB Computation Strategies in a B&B Algorithm: Application to the PFSP"
+      prefix: Extended Abstract
+      venue: Conference on Optimisation and Learning
+      year: 2025
+    - authors: G. Maudet, M. Batton-Hubert, P. Maillé, L. Toutain
+      title: Grouper les Capteurs Similaires Grâce à leurs Données dans le Contexte de Massive IoT
+      venue: ALGOTEL
+      year: May 2024
+      links:
+        HAL: https://hal.science/hal-04549902v1
+    - authors: G. Maudet, M. Batton-Hubert, P. Maillé, L. Toutain
+      title: Réduction de la Redondance de Messages des Capteurs dans un Contexte Massive IoT
+      venue: ALGOTEL
+      year: May 2023
+      links:
+        HAL: https://hal.science/hal-04079906
+
+- category: Preprint
+  items:
+    - authors: G. Maudet, M. Batton-Hubert, P. Maillé, L. Toutain
+      title: Grouping Sensors Based on Observations in a Massive IoT Deployment
+      links:
+        HAL: https://hal.science/hal-04424455v4
+
+# Travaux en cours : texte libre.
+- category: Ongoing Work
+  items:
+    - text: "“Adaptive Lower Bound Evaluation for the Permutation Flowshop Scheduling Problem,” in collaboration with Alisa Vorokhta. *Under review.*"
+    - text: "“SkyHOSTop: Cost-Aware Multi-Cloud Streaming Overlay Optimization,” in collaboration with Muhammad Arslan Tariq. *Under review.*"
+    - text: "“Cutting Plane Selection for Mixed-Integer Linear Programming Using Genetic Programming,” in collaboration with Mathis Da Cunha. *Under review.*"
+    - text: "“Performance Driven Portfolio Approach to Generalize Machine Learning for Mixed Integer Programming.” *In progress.*"
+    - text: "“Distance Based Clustering of the Mixed-Integer Programming Space for Portfolio-Based Machine Learning Generalization,” in collaboration with Baka Junior Cedric Blé. *In progress.*"

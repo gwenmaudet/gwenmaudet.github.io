@@ -1,0 +1,18 @@
+<section id="experience" class="page-section">
+  <h2>Experience &amp; Education</h2>
+
+  <div class="experience-list">
+{%- for e in site.data.experience %}
+    <article class="experience-item{% if e.current %} current{% endif %}">
+      <div class="experience-date">{{ e.dates }}</div>
+      <div class="experience-content">
+        <h3>{{ e.title }}</h3>
+        <p class="experience-place">{{ e.place }}</p>
+        {%- for para in e.paragraphs %}
+        {{ para | markdownify }}
+        {%- endfor %}
+      </div>
+    </article>
+{%- endfor %}
+  </div>
+</section>

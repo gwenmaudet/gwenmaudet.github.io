@@ -1,0 +1,13 @@
+{%- comment -%} Bandeau affiché tant qu'au moins un poste de _data/jobs.yml a « status: open ». {%- endcomment -%}
+{%- assign open_jobs = site.data.jobs | where: "status", "open" -%}
+{%- if open_jobs.size > 0 -%}
+<a class="jobs-banner" href="{{ '/work-with-me/#open-positions' | relative_url }}">
+  <span class="jobs-banner-label">We're hiring</span>
+  <span class="jobs-banner-text">
+    {{ open_jobs.size }} open position{% if open_jobs.size > 1 %}s{% endif %}:
+    {% for job in open_jobs %}{{ job.type }}{% if job.project %} ({{ job.project }}){% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}
+    · Master's theses and collaborations welcome
+  </span>
+  <span class="jobs-banner-cta">See the offers →</span>
+</a>
+{%- endif -%}

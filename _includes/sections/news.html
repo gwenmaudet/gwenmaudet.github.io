@@ -1,0 +1,70 @@
+{%- comment -%}
+  Latest News est construit automatiquement : toute entrée d'un fichier de données
+  qui porte « news_date: AAAA-MM-JJ » apparaît ici, avec une étiquette selon son type.
+  Facultatif : « news_title » et « news_text » remplacent le titre et le texte générés.
+  Chaque élément est rendu en HTML, préfixé par sa date pour le tri, puis on garde les plus récents.
+{%- endcomment -%}
+{%- assign max_news = 8 -%}
+{%- assign entries = "" | split: "" -%}
+
+{%- comment -%} Publications -> « New paper » {%- endcomment -%}
+{%- for cat in site.data.publications -%}{%- for pub in cat.items -%}{%- if pub.news_date -%}
+  {%- capture body -%}{%- if pub.news_text -%}{{ pub.news_text | markdownify }}{%- else -%}<p>{{ pub.authors | replace: "G. Maudet", "<strong>G. Maudet</strong>" }}{% if pub.venue %}, <em>{{ pub.venue }}</em>{% endif %}{% if pub.year %}, {{ pub.year }}{% endif %}.</p>{%- endif -%}{%- endcapture -%}
+  {%- assign link = nil -%}{%- for l in pub.links limit: 1 -%}{%- assign link = l[1] -%}{%- endfor -%}
+  {%- assign t = pub.news_title | default: pub.title -%}
+  {%- capture e -%}{{ pub.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=pub.news_date kind="paper" tag="New paper" title=t link=link body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}{%- endfor -%}
+
+{%- comment -%} Expérience -> « New position » {%- endcomment -%}
+{%- for x in site.data.experience -%}{%- if x.news_date -%}
+  {%- capture body -%}{%- if x.news_text -%}{{ x.news_text | markdownify }}{%- else -%}<p>{{ x.place }}</p>{%- endif -%}{%- endcapture -%}
+  {%- assign t = x.news_title | default: x.title -%}
+  {%- capture e -%}{{ x.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=x.news_date kind="position" tag="New position" title=t link="#experience" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}
+
+{%- comment -%} Projets -> « Funding » ou « Proposal submitted » {%- endcomment -%}
+{%- for g in site.data.grants -%}{%- if g.news_date -%}
+  {%- capture body -%}{%- if g.news_text -%}{{ g.news_text | markdownify }}{%- else -%}<p>{{ g.role }}</p>{%- endif -%}{%- endcapture -%}
+  {%- assign t = g.news_title | default: g.title -%}
+  {%- if g.status == "funded" -%}{%- assign tag = "Funding" -%}{%- else -%}{%- assign tag = "Proposal submitted" -%}{%- endif -%}
+  {%- capture e -%}{{ g.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=g.news_date kind="grant" tag=tag title=t link="#grants" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}
+
+{%- comment -%} Encadrement -> « New team member » {%- endcomment -%}
+{%- for grp in site.data.supervision -%}{%- for s in grp.people -%}{%- if s.news_date -%}
+  {%- capture body -%}{%- if s.news_text -%}{{ s.news_text | markdownify }}{%- else -%}<p>{{ s.topic }}</p>{%- endif -%}{%- endcapture -%}
+  {%- assign t = s.news_title | default: s.name -%}
+  {%- capture e -%}{{ s.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=s.news_date kind="team" tag="New team member" title=t link="#supervision" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}{%- endfor -%}
+
+{%- comment -%} Enseignement -> « Teaching » {%- endcomment -%}
+{%- for inst in site.data.teaching.institutions -%}{%- if inst.news_date -%}
+  {%- capture body -%}{{ inst.news_text | markdownify }}{%- endcapture -%}
+  {%- assign t = inst.news_title | default: inst.name -%}
+  {%- capture e -%}{{ inst.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=inst.news_date kind="teaching" tag="Teaching" title=t link="#teaching" body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}
+
+{%- comment -%} Postes ouverts -> « We're hiring » {%- endcomment -%}
+{%- for job in site.data.jobs -%}{%- if job.news_date and job.status == "open" -%}
+  {%- capture body -%}{%- if job.news_text -%}{{ job.news_text | markdownify }}{%- else -%}<p>{{ job.summary }}{% if job.deadline %} Apply by {{ job.deadline }}.{% endif %}</p>{%- endif -%}{%- endcapture -%}
+  {%- assign t = job.news_title | default: job.title -%}
+  {%- capture link -%}{{ '/work-with-me/' | relative_url }}#{{ job.id }}{%- endcapture -%}
+  {%- capture e -%}{{ job.news_date | date: "%Y-%m-%d" }}§{% include news-item.html date=job.news_date kind="job" tag="We're hiring" title=t link=link body=body %}{%- endcapture -%}
+  {%- assign entries = entries | push: e -%}
+{%- endif -%}{%- endfor -%}
+
+{%- assign entries = entries | sort | reverse -%}
+<div class="news-panel">
+    <h2>  Latest News</h2>
+
+    <div class="news-scroll">
+{%- for e in entries limit: max_news %}
+    {{ e | split: "§" | last }}
+{%- endfor %}
+    </div>
+</div>

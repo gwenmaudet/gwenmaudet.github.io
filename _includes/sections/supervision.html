@@ -1,0 +1,11 @@
+<section id="supervision" class="page-section">
+  <h2>Supervision</h2>
+{%- for g in site.data.supervision %}
+  <h3>{{ g.group }}</h3>
+  <ul>
+  {%- for s in g.people %}
+    <li><strong>{{ s.dates }} · {{ s.name }}</strong> — {{ s.topic }}</li>
+  {%- endfor %}
+  </ul>
+{%- endfor %}
+</section>

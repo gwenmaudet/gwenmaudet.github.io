@@ -1,0 +1,11 @@
+<section id="service" class="page-section">
+  <h2>Reviewing &amp; Service</h2>
+{%- for g in site.data.service %}
+  <h3>{{ g.group }}</h3>
+  <ul>
+  {%- for it in g.items %}
+    <li>{{ it | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {%- endfor %}
+  </ul>
+{%- endfor %}
+</section>

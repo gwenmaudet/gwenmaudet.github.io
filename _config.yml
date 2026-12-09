@@ -4,7 +4,7 @@ baseurl: ""
 url: "https://gwenmaudet.github.io"
 theme: minima
 author: Gwen Maudet
-email: ggwen.maudet at gmail.com
+email: ggwen.maudet@gmail.com
 
 markdown: kramdown
 
@@ -16,3 +16,13 @@ header_pages:
 
 minima:
   skin: classic
+
+exclude:
+  - cv/
+  - scripts/
+  - extrash
+  - index_old.md
+  - .idea/
+  - MISE-A-JOUR.md
+  - _jobs/
+  - _news/

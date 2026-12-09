@@ -1,0 +1,16 @@
+# Grands axes de recherche (section Research > Overview).
+- dates: 2023–Now
+  current: true
+  title: Machine Learning for Mixed-Integer Linear Programming
+  intro: "**Postdoc in ML for exact solvers**, with a focus on:"
+  points:
+    - "**Human-readable ML strategies** for solver component improvement."
+    - "**MILP instance similarity and portfolio approaches** for generalization of ML across heterogeneous instances."
+    - "**Mathematical modelling** of networking and industrial problems."
+
+- dates: 2020–2023
+  title: Sensor Networks & IoT
+  intro: "PhD research on **data collection in Massive IoT networks**, with a focus on:"
+  points:
+    - "**Sensor similarity** based on sensing transmissions."
+    - "**Energy-efficient monitoring** through scheduling and redundancy reduction in communications."

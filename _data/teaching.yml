@@ -1,0 +1,42 @@
+# news_date + news_text sur un établissement -> actualité « Teaching » dans Latest News.
+# Enseignement.
+# themes : les mots-clés affichés en haut de la section.
+themes:
+  - title: Mathematical Foundations
+    keywords: [Algebra, Probability & Statistics, Signal Processing]
+  - title: Optimization Algorithms
+    keywords: [MILP, Branch & Bound, Branching & Search, Population-Based Algorithms]
+  - title: Computational Practice
+    keywords: [Python, MATLAB, Data Science, SCIP, DEAP, Jupyter Notebooks]
+
+# institutions : un bloc par établissement. Chaque bloc contient des parties
+# (label en gras, texte, puis une liste de points).
+institutions:
+  - name: University of Luxembourg · 2024–2025
+    parts:
+      - label: "Project supervision:"
+        text: Semester-long projects with teams of three Master's students, around four hours of group work per week.
+        items:
+          - "**2024** — Lower-bound strategies in Branch & Bound for the Permutation Flowshop Problem."
+          - "**2025** — Cutting-plane selection in Branch & Bound."
+      - label: "Lectures:"
+        text: Master's students in Information and Computer Sciences.
+        items:
+          - "**Winter 2024:** 4 × 1.5-hour lectures · 58 students."
+          - "**Winter 2025:** 6 × 1.5-hour lectures · 62 students."
+      - label: "Lecture resources:"
+        items:
+          - "Introduction to Branch & Bound — [Slides](/teaching/2025-intro_to_B_and_B.pdf)"
+          - "Searching and Branching in Branch & Bound — [Slides](/teaching/2025-searching_and_branching.pdf)"
+          - "Population-Based Algorithms — [Slides](/teaching/2025-population_based_algorithms.pdf)"
+          - "Travelling Salesman Problem — [Exercises](/teaching/2025-TSP_exercice.ipynb) · [Correction](/teaching/2025-TSP_correction.ipynb)"
+
+  - name: IMT Atlantique · Rennes · 2022–2023
+    parts:
+      - label: "Practice teaching"
+        text: in the international Master's program in Information Technology.
+        items:
+          - "**2022:** 49 hours · 12 students."
+          - "**2023:** 40 hours · 24 students."
+      - label: "Topics:"
+        text: Algebra, probability and statistics, Python, data science, MATLAB, signal processing, operations research and problem solving.

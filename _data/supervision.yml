@@ -1,0 +1,37 @@
+# news_date: AAAA-MM-JJ sur une personne -> actualité « New team member » dans Latest News.
+# Encadrement, par groupe. Ajouter une personne = ajouter 3 lignes.
+- group: PhD Students
+  people:
+    - dates: 2023–Present
+      name: Alisa Vorokhta
+      topic: Machine learning for improving lower-bound computation.
+    - dates: 2026–Present
+      name: Simon Renard
+      topic: Enhancing solver branching strategies through machine learning.
+    - dates: 2026
+      name: Muhammad Arslan Tariq
+      topic: Streaming through multi-cloud, multi-path connections; path optimization using MILP formulations.
+
+- group: Interns
+  people:
+    - dates: 2025
+      name: Baka Junior Cedric Blé
+      topic: Clustering the mixed-integer programming space; 5 months.
+    - dates: 2025
+      name: Mathis Da Cunha
+      topic: Cutting-plane selection in Branch & Bound; 5 months.
+    - dates: 2022
+      name: Issam Belhorma
+      topic: Kriging techniques for sensor position estimation; 5 months.
+    - dates: 2021
+      name: Carlos Delgado
+      topic: Sensor deployment in green walls; 3 months.
+
+- group: Student Projects & Jobs
+  people:
+    - dates: 2025
+      name: Diptaraj Sen
+      topic: Evaluating instance benchmarks using distances between optimization instances; 3 months, 5 h/week.
+    - dates: 2024
+      name: Daniele Ferrario
+      topic: Understanding a reinforcement-learning framework for cutting-plane selection; 5 months, 5 h/week.

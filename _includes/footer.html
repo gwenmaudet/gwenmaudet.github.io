@@ -1,7 +1,9 @@
+{%- assign p = site.data.profile -%}
 <footer class="site-footer">
   <div class="footer-content">
-    <div>Gwen Maudet</div>
-    <div><a href="mailto:ggwen.maudet at gmail.com">ggwen.maudet at gmail.com</a></div>
-    <div>Postdoctoral researcher</div>
+    <div>{{ p.name }}</div>
+    <div><a href="mailto:{{ p.email }}">{{ p.email }}</a></div>
+    <div>{{ p.position }}</div>
+    <div><a href="{{ '/work-with-me/' | relative_url }}">Work with me · Open positions</a></div>
   </div>
 </footer>

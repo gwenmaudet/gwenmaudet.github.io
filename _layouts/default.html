@@ -4,19 +4,25 @@
     {%- include head.html -%}
   </head>
   <body>
-    
 
+{%- assign home = '/' | relative_url -%}
+{%- if page.url == '/' -%}{%- assign home = '' -%}{%- endif -%}
 <nav class="custom-main-nav">
-  <span class="nav-name">Gwen Maudet</span>
+  <span class="nav-name"><a href="{{ '/' | relative_url }}">{{ site.data.profile.name }}</a></span>
 
   <div class="nav-links">
+    {%- if page.url == '/' %}
     <a href="">↑ Back to top</a>
-    <a href="#experience">Experience &amp; Education</a>
-    <a href="#research">Research</a>
-    <a href="#teaching">Teaching</a>
-    <a href="#supervision">Supervision</a>
-    <a href="#service">Reviewing &amp; Service</a>
-    <a href="#interests">Other Interests</a>
+    {%- else %}
+    <a href="{{ '/' | relative_url }}">← Home</a>
+    {%- endif %}
+    <a href="{{ home }}#experience">Experience &amp; Education</a>
+    <a href="{{ home }}#research">Research</a>
+    <a href="{{ home }}#teaching">Teaching</a>
+    <a href="{{ home }}#supervision">Supervision</a>
+    <a href="{{ home }}#service">Reviewing &amp; Service</a>
+    <a href="{{ home }}#interests">Other Interests</a>
+    <a class="nav-highlight" href="{{ '/work-with-me/' | relative_url }}">Work with me</a>
   </div>
 </nav>
     <div class="wrapper">

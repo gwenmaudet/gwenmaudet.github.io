@@ -1,0 +1,12 @@
+- name: Prof. Grégoire Danoy
+  url: https://danoy.gforge.uni.lu/
+  description: Professor, PCOG, SnT, University of Luxembourg.
+  role: Postdoctoral mentor
+- name: Prof. Patrick Maillé
+  url: https://www.imt-atlantique.fr/fr/personne/patrick-maille
+  description: Full Professor, SRCD, IRISA, IMT Atlantique, France.
+  role: PhD supervisor
+- name: Prof. El-Houssaine Aghezzaf
+  url: https://ea18.ugent.be/people/4/el-houssaine-aghezzaf/
+  description: Professor, ISyE-O, ISyE-PD, Ghent University, Belgium.
+  role: Collaborator on grant proposals

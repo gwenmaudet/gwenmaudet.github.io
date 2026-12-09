@@ -1146,3 +1146,147 @@ img {
   }
 
 }
+
+
+/* =========================================================
+   Open positions: banner, "Work with me" page, job pages
+   ========================================================= */
+
+.jobs-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+
+  margin: 0 0 2.5rem 0;
+  padding: 1rem 1.3rem;
+
+  color: var(--text);
+  background: var(--accent-light);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+
+  transition: transform 0.15s ease;
+}
+
+.jobs-banner:hover {
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.jobs-banner-label {
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.jobs-banner-text {
+  flex: 1;
+  font-weight: 600;
+}
+
+.jobs-banner-cta {
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.nav-links a.nav-highlight {
+  font-weight: 700;
+}
+
+.job-list {
+  display: grid;
+  gap: 1.2rem;
+  margin: 1rem 0 2.5rem 0;
+}
+
+.job-card {
+  padding: 1.2rem 1.4rem;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.job-card h3 {
+  margin: 0.2rem 0 0.5rem 0;
+}
+
+.job-type {
+  color: var(--muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.job-meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.job-more {
+  font-weight: 600;
+}
+
+.job-facts {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.3rem 1.2rem;
+
+  margin: 1rem 0 2rem 0;
+  padding: 1rem 1.3rem;
+
+  background: var(--accent-light);
+  border-radius: 8px;
+}
+
+.job-facts dt {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.job-facts dd {
+  margin: 0;
+}
+
+.job-closed {
+  padding: 0.6rem 1rem;
+  background: var(--accent-light);
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Latest News: automatic tags */
+.news-tag {
+  display: inline-block;
+  margin-bottom: 0.3rem;
+  padding: 0.1rem 0.55rem;
+
+  color: var(--accent);
+  background: var(--accent-light);
+  border-radius: 999px;
+
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.news-tag-job {
+  color: #fff;
+  background: var(--accent);
+}
+
+.job-card details summary {
+  color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.job-card details[open] summary {
+  margin-bottom: 1rem;
+}

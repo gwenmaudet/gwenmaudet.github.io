@@ -1,0 +1,24 @@
+# Profil : en-tête de la page d'accueil, pied de page et en-tête du CV.
+# Les textes acceptent le Markdown : **gras**, *italique*, [lien](https://...).
+name: Gwen Maudet
+position: Postdoctoral Researcher
+affiliations:
+  - name: University of Luxembourg
+    url: https://www.uni.lu/snt-en/
+  - name: SnT · PCOG
+    url: https://www.uni.lu/snt-en/research-groups/pcog/
+photo: gwen.JPG
+bio: >-
+  I work at the intersection of mathematical optimization, machine
+  learning, and algorithm design, with applications to industrial
+  optimization and networking problems.
+email: ggwen.maudet@gmail.com
+orcid: https://orcid.org/0000-0003-0340-2542
+linkedin: https://www.linkedin.com/in/gwen-maudet-1a1490171/
+cv_pdf: cv_gwen_maudet.pdf
+keywords:
+  - Mathematical modelling
+  - Combinatorial optimization
+  - Machine learning for exact solvers
+  - MILP instance similarity
+  - Massive IoT

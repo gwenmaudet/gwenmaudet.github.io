@@ -1,0 +1,9 @@
+<section id="interests" class="page-section">
+  <h2>Other Interests</h2>
+
+  <ul class="hobby-list">
+  {%- for i in site.data.interests %}
+    <li>{{ i.icon }} <strong>{{ i.title }}</strong> — {{ i.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>
+  {%- endfor %}
+  </ul>
+</section>

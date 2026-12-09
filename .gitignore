@@ -1,0 +1,6 @@
+# Fichiers de PyCharm (propres à ton ordinateur)
+.idea/
+
+# Site construit localement par Jekyll
+_site/
+.jekyll-cache/

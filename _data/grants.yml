@@ -1,0 +1,37 @@
+# Projets financés et propositions soumises.
+# status: funded  -> « Funded Projects » ; status: submitted -> « Submitted Proposals »
+# news_date (facultatif) : fait apparaître l'entrée dans Latest News à cette date,
+# avec l'étiquette « Funding » ou « Proposal submitted ».
+# news_title / news_text (facultatifs) : remplacent le titre et le texte de l'actualité.
+- status: funded
+  dates: 2027–2030
+  news_date: 2026-11-30
+  news_title: LESMO project accepted for funding!
+  news_text: >-
+    The binational Luxembourg–Ghent project
+    **Learning-Enhanced Two-Stage Stochastic Mixed-Integer Optimization for On-Site Energy Management**
+    has been accepted for funding, with a total budget of **€1.2 million**.
+    A PhD and a postdoctoral position are open: [see the offers](/work-with-me/).
+  title: Learning-Enhanced Two-Stage Stochastic Mixed-Integer Optimization for On-Site Energy Management (LESMO)
+  programme: "[FNR](https://www.fnr.lu/)–[FWO](https://www.fwo.be/en/) bilateral funding programme."
+  role: Accepted for funding · Lead writer.
+  description: >-
+    Binational project between the University of Luxembourg, led by
+    Grégoire Danoy, and Ghent University, in collaboration with
+    El-Houssaine Aghezzaf. The project aims to accelerate stochastic
+    MILP solving through machine learning for both exact and approximate
+    optimization methods. Awarded €1.2 million in funding across the
+    two institutions, it includes an industrial partnership with
+    Laborelec, ENGIE's R&D centre, to improve the efficiency of its
+    [energy management system](https://www.laborelec.com/ems-solution-to-maximize-renewable-power-self-consumption/).
+
+- status: submitted
+  title: Machine Learning-Enhanced Stochastic Optimization
+  programme: "[Marie Skłodowska-Curie Actions Postdoctoral Fellowships](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships)."
+  role: Lead writer · Under evaluation.
+  description: >-
+    Proposal developed in collaboration with Ghent University, under the
+    supervision of El-Houssaine Aghezzaf, to integrate machine learning
+    into stochastic MILP solving, with a focus on accelerating exact
+    optimization methods. The proposal requests funding for a two-year
+    postdoctoral fellowship. Decision expected in April 2027.
