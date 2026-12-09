@@ -1353,3 +1353,136 @@ img {
 .news-tag-service, .news-tag-teaching, .news-tag-team {
   color: var(--muted);
 }
+
+/* Work with me: research themes with images */
+.theme-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.4rem;
+  margin: 1rem 0 2.5rem 0;
+}
+
+@media (max-width: 750px) {
+  .theme-grid { grid-template-columns: 1fr; }
+}
+
+.theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+
+  padding: 1.1rem 1.2rem 1.3rem 1.2rem;
+  background: var(--background);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.theme-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.theme-card h3 {
+  margin: 0.3rem 0 0 0;
+}
+
+.theme-card p {
+  margin: 0;
+}
+
+.theme-wide { grid-column: 1 / -1; }
+.theme-wide img { height: 420px; }
+
+/* =========================================================
+   Menu layout (desktop + phone) — overrides the rules above
+   ========================================================= */
+
+.custom-main-nav { flex-wrap: nowrap; }
+
+.nav-links { flex: 1; min-width: 0; }
+
+a.nav-highlight {
+  flex: 0 0 auto;
+  margin-left: auto;
+  padding: 0.4rem 1rem;
+
+  color: #fff;
+  background: var(--accent);
+  border-radius: 999px;
+
+  font-weight: 700;
+  font-size: 0.98rem;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+a.nav-highlight:hover, a.nav-highlight:visited {
+  color: #fff;
+  text-decoration: none;
+}
+
+a.nav-highlight:hover { opacity: 0.9; }
+
+@media (max-width: 900px) {
+  .custom-main-nav {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    overflow: visible;
+    gap: 0.4rem 0.8rem;
+    padding: 0.6rem 0.9rem 0.3rem 0.9rem;
+  }
+
+  .nav-name {
+    order: 1;
+    flex: 1;
+    margin: 0;
+    font-size: 1.1rem;
+  }
+
+  a.nav-highlight {
+    order: 2;
+    padding: 0.3rem 0.85rem;
+    font-size: 0.9rem;
+  }
+
+  /* Section links: one line that scrolls sideways */
+  .nav-links {
+    order: 3;
+    flex: 0 0 100%;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 0.3rem;
+    /* soft fade on the right: hints that the row scrolls */
+    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+    mask-image: linear-gradient(to right, #000 85%, transparent);
+  }
+
+  .nav-links::-webkit-scrollbar { display: none; }
+
+  .nav-links a {
+    font-size: 0.88rem;
+    padding: 0.15rem 0.7rem;
+  }
+}
+
+/* Open-positions banner on phones: stack the three parts */
+@media (max-width: 650px) {
+  .jobs-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.4rem;
+  }
+
+  .job-facts { grid-template-columns: 1fr; gap: 0.1rem; }
+  .job-facts dd { margin-bottom: 0.5rem; }
+
+  .theme-card img { height: 180px; }
+}

@@ -1,0 +1,34 @@
+# Thèmes de recherche affichés sur la page Work with me (avec une image chacun).
+# wide: true -> la carte prend toute la largeur.
+# image : chemin d'une image dans assets/img/ ; keywords : mots-clés affichés en pastilles.
+- title: Cutting plane selection
+  image: /assets/img/cut-selection.svg
+  alt: Candidate cutting planes separating the LP optimum, each with a quality score
+  text: >-
+    Exact MILP solvers generate many candidate cuts but can only keep a few. I learn
+    functions that score the quality of each cut, so that the solver keeps the most useful ones.
+  keywords: [Cut scoring, Cut selection, Learned heuristics]
+
+- title: Interpretable learning with genetic programming
+  image: /assets/img/gp-framework.png
+  alt: Genetic programming framework evolving scoring functions evaluated inside SCIP
+  text: >-
+    Genetic programming evolves small formulas that the solver uses directly, and that a
+    human can read and check.
+  keywords: [Genetic programming, Interpretable ML, Algorithm design]
+
+- title: Optimization under uncertainty for energy
+  image: /assets/img/lesmo-energy.png
+  alt: Energy flows between internal production, external supply, storage and an industrial site
+  text: >-
+    Industrial energy management systems decide how to store, buy and consume energy under
+    uncertain prices, production and demand: large two-stage stochastic programs (LESMO project).
+  keywords: [Two-stage stochastic MILP, Energy management, Industrial use case]
+
+- title: Learning across scenarios
+  image: /assets/img/stochastic-context.png
+  alt: Decomposition methods solving many deterministic scenarios of a stochastic instance
+  text: >-
+    Decomposition methods solve the same kind of scenario again and again: a natural place
+    for learning to speed up each new solve.
+  keywords: [Benders / L-shaped, Progressive hedging, Learning from past solves]

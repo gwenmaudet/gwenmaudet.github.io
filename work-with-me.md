@@ -20,6 +20,18 @@ I am open to:
 {% endcapture %}
 {{ intro | markdownify }}
 
+<h2 id="themes">Research themes</h2>
+<div class="theme-grid">
+{%- for th in site.data.research_themes %}
+  <article class="theme-card{% if th.wide %} theme-wide{% endif %}">
+    {% if th.image %}<a href="{{ th.image | relative_url }}"><img src="{{ th.image | relative_url }}" alt="{{ th.alt | default: th.title }}" loading="lazy"></a>{% endif %}
+    <h3>{{ th.title }}</h3>
+    <p>{{ th.text }}</p>
+    {% if th.keywords %}<div class="teaching-keywords">{% for k in th.keywords %}<span>{{ k }}</span>{% endfor %}</div>{% endif %}
+  </article>
+{%- endfor %}
+</div>
+
 <h2 id="open-positions">Open positions</h2>
 {%- assign open_jobs = site.data.jobs | where: "status", "open" %}
 {% if open_jobs.size == 0 %}
