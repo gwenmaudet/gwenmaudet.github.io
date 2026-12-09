@@ -5,5 +5,6 @@
     <div><a href="mailto:{{ p.email }}">{{ p.email }}</a></div>
     <div>{{ p.position }}</div>
     <div><a href="{{ '/work-with-me/' | relative_url }}">Work with me · Open positions</a></div>
+    <div class="footer-copyright">© {{ site.time | date: "%Y" }} {{ p.name }}</div>
   </div>
 </footer>

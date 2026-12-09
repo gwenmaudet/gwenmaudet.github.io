@@ -1290,3 +1290,15 @@ img {
 .job-card details[open] summary {
   margin-bottom: 1rem;
 }
+
+/* =========================================================
+   Larger text at the top of the page
+   ========================================================= */
+
+.nav-name { font-size: 1.2rem; }
+.nav-links a { font-size: 0.98rem; }
+.position { font-size: 1.2rem; }
+.intro-bio { font-size: 1.15rem; }
+.social-links a { font-size: 1.05rem; }
+.tldr p { font-size: 1.15rem; }
+.footer-copyright { opacity: 0.8; font-size: 0.85rem; }

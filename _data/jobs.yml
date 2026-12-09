@@ -78,16 +78,15 @@
   status: open
   type: Postdoc
   project: LESMO
-  title: "Postdoc position: approximate methods for large-scale stochastic MILP"
+  title: "Postdoc position: approximate methods and language models for large-scale stochastic MILP"
   news_date: 2026-12-09        # TODO : mets la date de mise en ligne
   location: University of Luxembourg (SnT, PCOG), Esch-sur-Alzette
   start: TODO
   duration: TODO
   deadline: TODO
   summary: >-
-    Postdoc on approximate solving of large-scale stochastic mixed-integer programs:
-    a generalized GRASP metaheuristic combined with small, instance-specific language models,
-    and their hybridization with exact methods.
+    Postdoc on approximate methods for large-scale stochastic mixed-integer programs,
+    combining metaheuristics with language models. The exact research directions remain open.
   description: |
     #### The project
 
@@ -101,7 +100,9 @@
     #### Topic: approximate methods
 
     Exact methods quickly become too slow on large stochastic MIPs, where many scenarios must
-    be solved. The postdoc leads the project's work on **approximate methods**:
+    be solved. The postdoc focuses on **approximate methods and language models**. The topic is
+    still quite open and will be shaped with the successful candidate; the starting points
+    described in the project are:
 
     - **Generalized GRASP.** Extend the GRASP metaheuristic so that, for each fractional variable
       of the linear relaxation, the construction phase can fix it, or restrict it to a lower or upper
@@ -114,8 +115,10 @@
       high-quality solutions for a given instance or scenario, with validation and repair mechanisms.
     - **Validation** from single deterministic scenarios to full stochastic instances, on literature
       benchmarks and on realistic energy management instances from Laborelec.
-    - **Hybridization.** Integrate these approximate methods with the ML-enhanced exact methods
-      developed in the project into a unified hybrid framework.
+
+    Hybridization with exact methods is carried out by the PhD student and Gwen Maudet; the
+    postdoc will collaborate with them so that the approximate methods can be plugged into
+    the project's hybrid framework.
 
     #### Profile
 
