@@ -1401,21 +1401,23 @@ img {
    Menu layout (desktop + phone) — overrides the rules above
    ========================================================= */
 
-.custom-main-nav { flex-wrap: nowrap; }
+.custom-main-nav { flex-wrap: nowrap; gap: 1.25rem; }
 
 .nav-links { flex: 1; min-width: 0; }
 
 a.nav-highlight {
   flex: 0 0 auto;
   margin-left: auto;
-  padding: 0.4rem 1rem;
+  padding: 0.5rem 1.2rem;
 
   color: #fff;
   background: var(--accent);
   border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
 
   font-weight: 700;
-  font-size: 0.98rem;
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
   white-space: nowrap;
   text-decoration: none;
 }
@@ -1427,7 +1429,7 @@ a.nav-highlight:hover, a.nav-highlight:visited {
 
 a.nav-highlight:hover { opacity: 0.9; }
 
-@media (max-width: 900px) {
+@media (max-width: 1150px) {
   .custom-main-nav {
     width: 100%;
     flex-wrap: wrap;
@@ -1446,8 +1448,8 @@ a.nav-highlight:hover { opacity: 0.9; }
 
   a.nav-highlight {
     order: 2;
-    padding: 0.3rem 0.85rem;
-    font-size: 0.9rem;
+    padding: 0.45rem 1.05rem;
+    font-size: 1rem;
   }
 
   /* Section links: one line that scrolls sideways */
@@ -1485,4 +1487,21 @@ a.nav-highlight:hover { opacity: 0.9; }
   .job-facts dd { margin-bottom: 0.5rem; }
 
   .theme-card img { height: 180px; }
+}
+
+/* Medium screens: tighter section links so the menu stays on one line */
+@media (min-width: 1151px) and (max-width: 1300px) {
+  .nav-name { font-size: 1.05rem; }
+  .nav-links a { font-size: 0.88rem; padding: 0.15rem 0.55rem; }
+}
+
+/* Research themes: intro line and image captions */
+.theme-intro { margin: 0 0 1.2rem 0; color: var(--muted, #6b6b6b); }
+
+.theme-card p.theme-caption {
+  margin: -0.2rem 0 0.2rem 0;
+  font-size: 0.85rem;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--muted, #6b6b6b);
 }

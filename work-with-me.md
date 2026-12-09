@@ -21,10 +21,11 @@ I am open to:
 {{ intro | markdownify }}
 
 <h2 id="themes">Research themes</h2>
+<p class="theme-intro">A few examples of what I work on. These topics are illustrations, not a limit: other ideas in optimization and machine learning are welcome.</p>
 <div class="theme-grid">
 {%- for th in site.data.research_themes %}
   <article class="theme-card{% if th.wide %} theme-wide{% endif %}">
-    {% if th.image %}<a href="{{ th.image | relative_url }}"><img src="{{ th.image | relative_url }}" alt="{{ th.alt | default: th.title }}" loading="lazy"></a>{% endif %}
+    {% if th.image %}<a href="{{ th.image | relative_url }}"><img src="{{ th.image | relative_url }}" alt="{{ th.alt | default: th.title }}" loading="lazy"></a>{% if th.caption %}<p class="theme-caption">{{ th.caption }}</p>{% endif %}{% endif %}
     <h3>{{ th.title }}</h3>
     <p>{{ th.text }}</p>
     {% if th.keywords %}<div class="teaching-keywords">{% for k in th.keywords %}<span>{{ k }}</span>{% endfor %}</div>{% endif %}

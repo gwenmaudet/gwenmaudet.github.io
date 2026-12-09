@@ -1,34 +1,50 @@
 # Thèmes de recherche affichés sur la page Work with me (avec une image chacun).
 # wide: true -> la carte prend toute la largeur.
-# image : chemin d'une image dans assets/img/ ; keywords : mots-clés affichés en pastilles.
-- title: Cutting plane selection
+# image : chemin d'une image dans assets/img/ ; caption : légende sous l'image ;
+# keywords : mots-clés affichés en pastilles.
+- title: Redefining solver components
   image: /assets/img/cut-selection.svg
   alt: Candidate cutting planes separating the LP optimum, each with a quality score
+  caption: >-
+    Example: each candidate cut can be given a score, and the goal is to find the best
+    scoring function so the solver keeps the most useful cuts.
   text: >-
-    Exact MILP solvers generate many candidate cuts but can only keep a few. I learn
-    functions that score the quality of each cut, so that the solver keeps the most useful ones.
-  keywords: [Cut scoring, Cut selection, Learned heuristics]
+    Exact solvers rely on many components: cutting planes, branching, search strategies,
+    backdoors and more. I revisit these components in a very broad sense, often by
+    learning how they should make their decisions.
+  keywords: [Cuts, Branching, Search strategies, Backdoors]
 
-- title: Interpretable learning with genetic programming
+- title: Heuristics and genetic programming
   image: /assets/img/gp-framework.png
   alt: Genetic programming framework evolving scoring functions evaluated inside SCIP
+  caption: >-
+    Here, genetic programming evolves a scoring function for the node comparator
+    (nodecomp) in SCIP, which decides which node the branch-and-bound explores next.
   text: >-
-    Genetic programming evolves small formulas that the solver uses directly, and that a
-    human can read and check.
-  keywords: [Genetic programming, Interpretable ML, Algorithm design]
+    Heuristics, metaheuristics and hyper-heuristics, including genetic programming. They
+    can be used in many ways: directly to solve a problem, or to guide another solution
+    method.
+  keywords: [Heuristics, Metaheuristics, Hyper-heuristics, Genetic programming]
 
-- title: Optimization under uncertainty for energy
-  image: /assets/img/lesmo-energy.png
-  alt: Energy flows between internal production, external supply, storage and an industrial site
-  text: >-
-    Industrial energy management systems decide how to store, buy and consume energy under
-    uncertain prices, production and demand: large two-stage stochastic programs (LESMO project).
-  keywords: [Two-stage stochastic MILP, Energy management, Industrial use case]
-
-- title: Learning across scenarios
+- title: Stochastic optimization and machine learning
   image: /assets/img/stochastic-context.png
-  alt: Decomposition methods solving many deterministic scenarios of a stochastic instance
+  alt: L-shaped and progressive hedging decomposition methods for two-stage stochastic optimization
+  caption: >-
+    Exact solution frameworks for two-stage stochastic optimization: the L-shaped method
+    and progressive hedging.
   text: >-
-    Decomposition methods solve the same kind of scenario again and again: a natural place
-    for learning to speed up each new solve.
-  keywords: [Benders / L-shaped, Progressive hedging, Learning from past solves]
+    I work on stochastic optimization and on making its solution methods more efficient
+    with machine learning.
+  keywords: [Two-stage stochastic MILP, L-shaped / Benders, Progressive hedging]
+
+- title: Industrial problems
+  image: /assets/img/lesmo-energy.png
+  alt: Energy flows between solar panels, a battery, the grid and an industrial site
+  caption: >-
+    Energy management system in a company: a battery and solar panels lower the electricity
+    bill, and the goal is to decide in real time (every 15 minutes) when to consume and
+    when to store energy.
+  text: >-
+    I want to work on all kinds of industrial problems: energy, networks, Industry 4.0 and
+    more.
+  keywords: [Energy, Networks, Industry 4.0]
