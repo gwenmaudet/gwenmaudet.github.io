@@ -12,7 +12,7 @@
     Cut selection: candidate cuts are scored by a learned function, and the best one is
     added to the problem.
 
-- title: (Hyper-) (Meta)- Heuristics
+- title: (Hyper-) (Meta-) Heuristics
   text: >-
     Heuristics, metaheuristics and hyper-heuristics are key tools in optimization and
     beyond. I use them either to solve problems directly or to guide another solution
