@@ -75,15 +75,16 @@
 {%- endif -%}{%- endfor -%}
 
 {%- assign entries = entries | sort | reverse -%}
-<div class="news-panel">
-    <h2>  Latest News</h2>
-
+<section id="news" class="page-section">
+  <h2>Latest News</h2>
+  <div class="news-panel">
     <div class="news-scroll">
 {%- for e in entries %}
     {{ e | split: "§" | last }}
 {%- endfor %}
     </div>
-</div>
+  </div>
+</section>
 <script>
   // Ne garde que les actualités des 12 derniers mois (calculé à chaque visite),
   // et au plus {{ max_news }} actualités.

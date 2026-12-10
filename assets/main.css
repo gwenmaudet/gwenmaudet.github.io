@@ -1541,3 +1541,8 @@ a.nav-highlight:hover { opacity: 0.9; }
   .theme-grid { grid-template-columns: 1fr; }
   .theme-card img, .theme-wide img { height: auto; max-height: 260px; }
 }
+
+/* Latest news: section title outside the box, the box only holds the scrolling list */
+#news { margin-bottom: 3.5rem; }
+#news .news-panel { margin: 0; }
+#news .news-scroll { border-top: none; }
