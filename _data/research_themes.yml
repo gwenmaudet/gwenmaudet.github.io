@@ -1,7 +1,7 @@
 # Thèmes de recherche affichés sur la page Work with me (3 cartes par ligne).
 # Ordre d'affichage dans chaque carte : titre, texte, image, légende.
 # image : chemin d'une image dans assets/img/ ; caption : légende (décrit l'image).
-- title: Redefining solver components
+- title: Solver components redefinition
   text: >-
     Exact solvers are built from many components: cutting planes, branching, search
     strategies, backdoors. I redefine these components in a broad sense, often by learning
@@ -12,7 +12,7 @@
     Cut selection: candidate cuts are scored by a learned function, and the best one is
     added to the problem.
 
-- title: Heuristics and genetic programming
+- title: (Hyper-) (Meta)- Heuristics
   text: >-
     Heuristics, metaheuristics and hyper-heuristics are key tools in optimization and
     beyond. I use them either to solve problems directly or to guide another solution
@@ -33,7 +33,7 @@
     Two exact frameworks for two-stage stochastic optimization: L-shaped (left) and
     progressive hedging (right).
 
-- title: Industrial problems
+- title: Industrial and applied problems
   text: >-
     Real applications bring the hardest and most interesting models. I aim to work on all
     kinds of industrial problems: energy, networks, Industry 4.0 and more.
