@@ -15,6 +15,14 @@
 
 - category: International Conferences
   items:
+    - authors: M. A. Tariq, G. Maudet, G. Danoy, P. Bouvry
+      title: "SkyHOSTop: Cost-Aware Multi-Cloud Streaming Overlay Optimization"
+      news_date: "2026-10"
+      venue: IEEE International Conference on Cloud Engineering (IC2E)
+      year: 2026
+      rank: "CORE: B"
+      links:
+        Link: https://ieeexplore.ieee.org/abstract/document/11811596
     - authors: A. Vorokhta, G. Maudet, G. Danoy
       title: Selecting the Best Lower-Bound Strategy in a Branch-and-Bound Algorithm Using Genetic Programming
       news_date: "2026-01"
@@ -104,7 +112,6 @@
 - category: Ongoing Work
   items:
     - text: "“Adaptive Lower Bound Evaluation for the Permutation Flowshop Scheduling Problem,” in collaboration with Alisa Vorokhta. *Under review.*"
-    - text: "“SkyHOSTop: Cost-Aware Multi-Cloud Streaming Overlay Optimization,” in collaboration with Muhammad Arslan Tariq. *Under review.*"
     - text: "“Cutting Plane Selection for Mixed-Integer Linear Programming Using Genetic Programming,” in collaboration with Mathis Da Cunha. *Under review.*"
     - text: "“Performance Driven Portfolio Approach to Generalize Machine Learning for Mixed Integer Programming.” *In progress.*"
     - text: "“Distance Based Clustering of the Mixed-Integer Programming Space for Portfolio-Based Machine Learning Generalization,” in collaboration with Baka Junior Cedric Blé. *In progress.*"
